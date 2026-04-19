@@ -1,0 +1,21 @@
+### Get 
+GET http://localhost:4004/odata/v4/books/
+
+### Get all books
+GET http://localhost:4004/odata/v4/books/BooksSet
+### Get one book
+GET http://localhost:4004/odata/v4/books/BooksSet(e5a43711-642e-47a6-b15e-533d6964a6c6)
+### Get metadata
+GET http://localhost:4004/odata/v4/books/$metadata
+
+###
+POST http://localhost:4004/odata/v4/books/BooksSet
+Content-Type: application/json
+
+{
+  "title": "The Road to Nowhere",
+  "author": "Decaf Gaming",
+  "price": 3.99,
+  "published_date": "2026-01-21T00:00:00Z",
+  "digital_copy": false
+}
